@@ -15,7 +15,7 @@ export const NAV = [
 
 export const NUMBERS = [
   { to: 4, suffix: "", unit: "yrs", label: "Nearly four years building production web & mobile apps" },
-  { to: 100, suffix: "K", unit: "", label: "Registered agents on the app I work on" },
+  { to: 87, suffix: "K+", unit: "", label: "Users on the app I helped build" },
   { to: 40, suffix: "K", unit: "", label: "Daily active users, worldwide" },
   { to: 18, suffix: "", unit: "", label: "Languages the app is translated into" },
 ];
@@ -60,7 +60,7 @@ export const STORIES: Story[] = [
   {
     kicker: "Backend",
     headline: "From 4 seconds to under 1",
-    sub: "Faster data for 100K agents · eXp Realty",
+    sub: "Faster data for nearly 90K users · eXp Realty",
     problem:
       "Pages waited on slow calls to the client's remote OData service, taking 2–4 seconds each time.",
     did: "I built scheduled jobs on AWS (EventBridge + ECS) that copy that data into our own PostgreSQL database, added the right indexes, tuned the SQL, and put a Redis cache in front of DynamoDB.",
@@ -69,21 +69,21 @@ export const STORIES: Story[] = [
   {
     kicker: "Web",
     headline: "A faster site, happier users",
-    sub: "Django to Next.js rebuild · Markytics.AI",
+    sub: "Monytics fintech platform · Markytics.AI",
     problem:
-      "The company website was built on Django templates and needed to be faster and better for search.",
-    did: "I migrated it to Next.js 13 (App Router, server-side rendering for SEO) with Tailwind CSS, then built the mobile app from scratch and published it to both stores.",
+      "Monytics, a fintech platform where about 10K investors put real money into invoice discounting (from ₹1 lakh per investment), ran on a Django-templated website that needed to be faster and better for search.",
+    did: "I migrated it to Next.js 13 (App Router, server-side rendering for SEO) with Tailwind CSS, then built the mobile app from scratch, published it to both stores, and wired up Razorpay for real-money payments.",
     result: ["+50% performance", "+60% user engagement"],
   },
 ];
 
 export const PROJECTS = [
-  { no: "01", title: "Cross-platform app", where: "eXp Realty", platform: "iOS · Android · Web", stack: "React Native, Expo", year: "2025 – now" },
-  { no: "02", title: "Real-time chat & voice", where: "eXp Realty", platform: "iOS · Android · Web", stack: "React Native, Expo, 18 languages", year: "2025 – now" },
-  { no: "03", title: "API & data sync platform", where: "eXp Realty", platform: "Backend", stack: "Node.js, PostgreSQL, DynamoDB, Redis, EventBridge", year: "2025 – now" },
-  { no: "04", title: "Sign-in & security", where: "eXp Realty", platform: "Mobile · Web", stack: "Okta SSO, Cognito, Apple & Google, biometrics", year: "2025 – now" },
-  { no: "05", title: "Marketing website", where: "Markytics.AI", platform: "Web", stack: "Next.js 13, Tailwind CSS, AWS", year: "2022 – 24" },
-  { no: "06", title: "Mobile app, zero to store", where: "Markytics.AI", platform: "iOS · Android", stack: "Expo, Redux, React Query, Razorpay", year: "2022 – 24" },
+  { no: "01", title: "Cross-platform app", where: "eXp Realty", platform: "iOS · Android · Web", stack: "React Native, Expo", year: "2025 – 2026" },
+  { no: "02", title: "Real-time chat & voice", where: "eXp Realty", platform: "iOS · Android · Web", stack: "React Native, Expo, 18 languages", year: "2025 – 2026" },
+  { no: "03", title: "API & data sync platform", where: "eXp Realty", platform: "Backend", stack: "Node.js, PostgreSQL, DynamoDB, Redis, EventBridge", year: "2025 – 2026" },
+  { no: "04", title: "Sign-in & security", where: "eXp Realty", platform: "Mobile · Web", stack: "Okta SSO, Cognito, Apple & Google, biometrics", year: "2025 – 2026" },
+  { no: "05", title: "Fintech investment website", where: "Markytics.AI · Monytics", platform: "Web", stack: "Next.js 13, Tailwind CSS, AWS", year: "2022 – 24" },
+  { no: "06", title: "Investing app, zero to store", where: "Markytics.AI · Monytics", platform: "iOS · Android", stack: "Expo, Redux, React Query, Razorpay", year: "2022 – 24" },
 ];
 
 export type Job = {
@@ -105,13 +105,13 @@ export const JOBS: Job[] = [
     company: "Markytics.AI",
     role: "Frontend Developer",
     dates: "Dec 2022 – Nov 2024",
-    note: "Rebuilt the company's web presence and launched its first mobile app.",
+    note: "Built the web and mobile apps for Monytics, a fintech investment platform with about 10K investors and investments starting at ₹1 lakh.",
     startYear: 2022.95,
     endYear: 2025,
     points: [
       ["Website", "Moved a Django-templated site to Next.js 13 with server rendering for SEO. +50% performance, +60% engagement."],
       ["Mobile app", "Built a React Native (Expo) app from scratch with Redux and React Query. Published on both stores."],
-      ["Payments & login", "Razorpay payments, session-based auth, Google Sign-In and reCAPTCHA."],
+      ["Payments & login", "Razorpay for real-money investments (from ₹1 lakh each), session-based auth, Google Sign-In and reCAPTCHA."],
       ["Hosting", "Deployed on AWS EC2 (PM2) and Amplify."],
     ],
     links: [
@@ -124,7 +124,7 @@ export const JOBS: Job[] = [
     company: "CentraLogic",
     role: "Software Engineer",
     dates: "Jan 2025 – Present",
-    note: "Working for eXp Realty, a US real-estate brokerage listed on NASDAQ. 100K registered agents, ~40K active every day.",
+    note: "Client work for eXp Realty (2025–2026), a US real-estate brokerage listed on NASDAQ. Nearly 90K users, ~40K active every day.",
     startYear: 2025,
     endYear: 2026.95,
     points: [

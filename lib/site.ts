@@ -21,20 +21,21 @@ if (
 
 export const PERSON = {
   name: "Shubham Nanaware",
-  jobTitle: "Full-Stack Software Engineer",
+  jobTitle: "Full-Stack & Mobile Engineer",
   city: "Pune",
   country: "IN",
 };
 
-export const SITE_TITLE = "Shubham Nanaware | Full-Stack Software Engineer in Pune";
+export const SITE_TITLE = "Shubham Nanaware | Full-Stack & Mobile Engineer in Pune";
 
 export const SITE_DESCRIPTION =
-  "Full-stack software engineer in Pune, India. Nearly 4 years building production web and mobile apps with React, Next.js, React Native, Node.js and AWS.";
+  "Full-stack and mobile engineer in Pune, India. Nearly 4 years building production web and mobile apps with React, Next.js, React Native, Node.js and AWS.";
 
 export const KEYWORDS = [
   "Shubham Nanaware",
   "full-stack developer Pune",
   "full-stack software engineer",
+  "full-stack and mobile engineer",
   "React developer",
   "Next.js developer",
   "React Native developer",

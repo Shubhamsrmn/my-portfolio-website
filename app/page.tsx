@@ -31,7 +31,7 @@ import {
 } from "@/lib/content";
 
 const INTRO =
-  "Full-stack engineer with nearly four years of experience shipping websites and mobile apps with React, Next.js, React Native and Node.js on AWS. Right now I help power an app used by 100,000 real-estate agents around the world, and I use AI tools like Claude, Cursor and Codex every day to build faster.";
+  "Full-stack engineer with nearly four years of experience shipping websites and mobile apps with React, Next.js, React Native and Node.js on AWS. At CentraLogic I helped build an app used by nearly 90,000 users around the world, and I use AI tools like Claude, Cursor and Codex every day to build faster.";
 
 const CONTACT_COPY =
   "I\u2019m open to full-stack and mobile engineering roles. If you have a product that needs to be fast, reliable and used by many people, I\u2019d love to hear about it.";
@@ -90,10 +90,10 @@ export default function Home() {
             className="ink-press font-masthead font-black uppercase text-center text-masthead tracking-tight border-y-[3px] border-double border-ink-border py-3 md:py-4"
           >
             Shubham Nanaware
-            <span className="sr-only"> — Full-Stack Software Engineer in Pune, India</span>
+            <span className="sr-only"> — Full-Stack &amp; Mobile Engineer in Pune, India</span>
           </h1>
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-1 py-2 font-mono text-label uppercase tracking-[0.08em] sm:tracking-wider border-b border-ink-border">
-            <span>Full-stack software engineer</span>
+            <span>Full-stack &amp; mobile engineer</span>
             <span className="hidden md:inline">React · Next.js · React Native · Node.js · AWS</span>
             <span>Nearly 4 years in production</span>
           </div>
@@ -109,7 +109,7 @@ export default function Home() {
               </div>
               <div className="hero-ink" style={{ "--d": "80ms" } as React.CSSProperties}>
                 <h2 className="font-headline uppercase text-hero tracking-wide mt-2">
-                  I build apps that people use every day<span className="text-accent-terracotta">!</span>
+                  Turning ideas into apps that feel easy to use<span className="text-accent-terracotta">.</span>
                 </h2>
               </div>
               <div className="hero-in" style={{ "--d": "200ms" } as React.CSSProperties}>
