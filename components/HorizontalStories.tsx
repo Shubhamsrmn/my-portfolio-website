@@ -49,13 +49,23 @@ export function HorizontalStories({ stories }: { stories: Story[] }) {
               <Reveal key={s.headline} variant="up" delay={i * 140} className="hs-slot">
                 <article className="hs-panel" data-active={page === i}>
                   <div className="hs-inner">
-                    <span
+                    <svg
                       aria-hidden="true"
-                      className="hs-ghost pointer-events-none select-none absolute -left-6 top-1/2 font-headline leading-none text-ink-primary/[0.06]"
+                      focusable="false"
+                      viewBox="0 0 260 200"
+                      className="hs-ghost pointer-events-none select-none absolute -left-6 top-1/2 w-[1.45em] h-[1em] text-ink-primary/[0.06]"
                       style={{ fontSize: "clamp(16rem, 34vw, 32rem)" }}
                     >
-                      0{i + 1}
-                    </span>
+                      <text
+                        x="0"
+                        y="170"
+                        fill="currentColor"
+                        fontFamily="var(--nf-headline), Impact, sans-serif"
+                        fontSize="200"
+                      >
+                        0{i + 1}
+                      </text>
+                    </svg>
 
                     <div className="hs-head">
                       <Label className="text-accent-terracotta">

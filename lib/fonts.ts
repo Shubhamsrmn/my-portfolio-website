@@ -14,7 +14,7 @@ import {
  * 1. Masthead Serif: Bodoni Moda (variable 400-900, masthead = LCP element, preload: true)
  * 2. Headline Condensed: Bebas Neue (weight 400, hero headline, preload: true)
  * 3. Narrative Editorial: Newsreader (normal & italic, primary longform copy, critical path, preload: true)
- * 4. Technical Monospace: JetBrains Mono (technical/data/code, non-critical, preload: false)
+ * 4. Technical Monospace: JetBrains Mono (above-the-fold masthead & header, preload: true)
  *
  * All fonts configure `display: 'swap'` and `subsets: ['latin']` for zero CLS and no FOIT.
  */
@@ -46,7 +46,7 @@ export const fontMono = JetBrains_Mono({
   subsets: ["latin"],
   display: "swap",
   variable: "--nf-mono",
-  preload: false,
+  preload: true,
 });
 
 // Also export alias by font name for ergonomics

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import avatarImg from "@/public/avatar.webp";
 import { Header } from "@/components/Header";
 import { Reveal } from "@/components/Reveal";
 import { CountUp } from "@/components/CountUp";
@@ -150,7 +151,7 @@ export default function Home() {
                     <div className="portrait lift border-2 border-ink-border bg-paper-card p-2">
                       <div className="relative aspect-[4/5] overflow-hidden bg-card-chocolate">
                         <Image
-                          src="/avatar.webp"
+                          src={avatarImg}
                           alt="Illustrated portrait of Shubham Nanaware"
                           fill
                           priority

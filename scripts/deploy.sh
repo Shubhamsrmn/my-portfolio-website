@@ -47,13 +47,17 @@ SYNC="aws s3 sync out s3://$BUCKET --region $REGION $DRY --only-show-errors"
 echo ">> 1/4 Hashed build assets (cache for a year)"
 $SYNC --exclude "*" --include "_next/static/*" --cache-control "public,max-age=31536000,immutable"
 
-echo ">> 2/4 Images, icons, PDF (cache for a day)"
-$SYNC --exclude "_next/static/*" --exclude "*.html" --exclude "*.txt" --exclude "*.xml" \
-      --cache-control "public,max-age=86400"
+echo ">> 2/4 Images, icons, manifest (cache for a year; invalidated on deploy)"
+$SYNC --exclude "_next/static/*" --exclude "*.html" --exclude "*.txt" --exclude "*.xml" --exclude "*.pdf" \
+      --cache-control "public,max-age=31536000"
 
-echo ">> 3/4 HTML, robots, sitemap, RSC payloads (always revalidate), uploaded last"
+echo ">> 2b/4 Resume PDF (browser cache 1 day, edge cache 1 year; invalidated on deploy)"
+$SYNC --exclude "*" --include "*.pdf" \
+      --cache-control "public,max-age=86400,s-maxage=31536000"
+
+echo ">> 3/4 HTML, robots, sitemap, RSC payloads (edge-cached, browser-revalidated), uploaded last"
 $SYNC --exclude "*" --include "*.html" --include "*.txt" --include "*.xml" \
-      --exclude "_next/static/*" --cache-control "public,max-age=0,must-revalidate"
+      --exclude "_next/static/*" --cache-control "public,max-age=0,s-maxage=31536000,must-revalidate"
 
 echo ">> 4/4 Removing files left over from a previous deployment"
 aws s3 sync out "s3://$BUCKET" --region "$REGION" $DRY --delete --size-only
