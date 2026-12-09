@@ -21,27 +21,33 @@ if (
 
 export const PERSON = {
   name: "Shubham Nanaware",
-  jobTitle: "Full-Stack & Mobile Engineer",
+  alternateName: "Shubhamsrmn",
+  jobTitle: "Full-Stack, Frontend & Mobile Developer",
   city: "Pune",
+  region: "Maharashtra",
   country: "IN",
 };
 
-export const SITE_TITLE = "Shubham Nanaware | Full-Stack & Mobile Engineer in Pune";
+export const SITE_TITLE = "Shubham Nanaware | Full-Stack, Frontend & Mobile Developer";
 
 export const SITE_DESCRIPTION =
-  "Full-stack and mobile engineer in Pune, India. Nearly 4 years building production web and mobile apps with React, Next.js, React Native, Node.js and AWS.";
+  "Portfolio of Shubham Nanaware, a Full-Stack & Frontend Developer in Pune, India. Nearly 4 years building React, Next.js, React Native, Node.js & AWS apps.";
 
 export const KEYWORDS = [
   "Shubham Nanaware",
+  "Shubhamsrmn",
+  "front-end developer",
+  "frontend developer",
+  "frontend developer Pune",
+  "full-stack developer",
   "full-stack developer Pune",
   "full-stack software engineer",
-  "full-stack and mobile engineer",
   "React developer",
   "Next.js developer",
   "React Native developer",
   "Expo developer",
   "Node.js developer",
-  "TypeScript",
+  "TypeScript developer",
   "AWS",
   "PostgreSQL",
   "DynamoDB",
@@ -50,8 +56,11 @@ export const KEYWORDS = [
   "software engineer portfolio",
 ];
 
-/** schema.org graph: Person + WebSite + ProfilePage, for rich results and knowledge-graph matching. */
-export function buildJsonLd() {
+/**
+ * schema.org graph: Person + WebSite + ProfilePage, for rich results and knowledge-graph matching.
+ * Evaluated at static build time so `dateModified` tracks the latest deployment.
+ */
+export function buildJsonLd(lastModified = new Date().toISOString()) {
   const personId = `${SITE_URL}/#person`;
   const siteId = `${SITE_URL}/#website`;
   return {
@@ -61,26 +70,39 @@ export function buildJsonLd() {
         "@type": "Person",
         "@id": personId,
         name: PERSON.name,
+        alternateName: PERSON.alternateName,
         givenName: "Shubham",
         familyName: "Nanaware",
         jobTitle: PERSON.jobTitle,
         description: SITE_DESCRIPTION,
         url: SITE_URL,
+        mainEntityOfPage: `${SITE_URL}/#profile`,
         image: `${SITE_URL}/avatar.webp`,
         email: `mailto:${EMAIL}`,
-        address: { "@type": "PostalAddress", addressLocality: PERSON.city, addressCountry: PERSON.country },
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: PERSON.city,
+          addressRegion: PERSON.region,
+          addressCountry: PERSON.country,
+        },
         worksFor: { "@type": "Organization", name: "CentraLogic" },
         alumniOf: {
           "@type": "CollegeOrUniversity",
           name: "Modern Education Society's Wadia College of Engineering, Pune University",
         },
         knowsAbout: [
+          "Frontend Development",
+          "Full-Stack Development",
+          "Mobile App Development",
           "React",
           "Next.js",
           "React Native",
           "Expo",
           "TypeScript",
           "JavaScript",
+          "Tailwind CSS",
+          "Redux Toolkit",
+          "TanStack Query",
           "Node.js",
           "Express.js",
           "PostgreSQL",
@@ -102,6 +124,7 @@ export function buildJsonLd() {
         "@id": siteId,
         url: SITE_URL,
         name: `${PERSON.name} — Portfolio`,
+        description: SITE_DESCRIPTION,
         inLanguage: "en",
         publisher: { "@id": personId },
       },
@@ -110,6 +133,9 @@ export function buildJsonLd() {
         "@id": `${SITE_URL}/#profile`,
         url: SITE_URL,
         name: SITE_TITLE,
+        description: SITE_DESCRIPTION,
+        dateCreated: "2026-11-09T00:00:00.000Z",
+        dateModified: lastModified,
         isPartOf: { "@id": siteId },
         mainEntity: { "@id": personId },
         inLanguage: "en",
