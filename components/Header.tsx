@@ -67,8 +67,8 @@ export function Header({ nav, resume }: { nav: NavItem[]; resume: string }) {
             );
           })}
         </nav>
-        <div className="flex items-center gap-3">
-          <span className="hidden lg:flex items-center gap-2 font-mono text-meta text-ink-muted">
+        <div className="flex items-center justify-end gap-3 lg:min-w-[16.5rem]">
+          <span className="hidden lg:flex items-center gap-2 font-mono text-meta text-ink-muted tabular-nums whitespace-nowrap">
             <span className="w-2 h-2 rounded-full bg-accent-green animate-pulse" />
             Pune · <LiveChronometer />
           </span>

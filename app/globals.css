@@ -213,61 +213,53 @@ html {
   transform: scale(1) rotate(var(--r, 0deg));
 }
 
-/* ───────── Page-load print animations ───────── */
+/* ───────── Page-load print animations ─────────
+   Keep above-the-fold text at opacity: 1 from frame 1 (and avoid filter: blur on the masthead)
+   so Largest Contentful Paint (LCP) fires immediately without render delay. */
 @keyframes ink-press {
   0% {
-    opacity: 0;
-    filter: blur(8px);
-    transform: scale(1.05);
+    transform: scale(1.025);
   }
   100% {
-    opacity: 1;
-    filter: blur(0);
     transform: none;
   }
 }
 .ink-press {
-  animation: ink-press 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation: ink-press 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 @keyframes paper-settle {
   from {
-    opacity: 0;
-    transform: translateY(26px) rotate(1.2deg);
+    transform: translateY(14px) rotate(0.6deg);
   }
   to {
-    opacity: 1;
     transform: none;
   }
 }
 .paper-settle {
-  animation: paper-settle 0.95s 0.2s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation: paper-settle 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 /* Above-the-fold entrances: pure CSS so they run at first paint, before JS hydrates */
 @keyframes hero-in {
   from {
-    opacity: 0;
-    transform: translateY(22px);
+    transform: translateY(14px);
   }
   to {
-    opacity: 1;
     transform: none;
   }
 }
 .hero-in {
-  animation: hero-in 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms) both;
+  animation: hero-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms) both;
 }
 @keyframes hero-ink {
   from {
-    opacity: 0;
     clip-path: inset(-20px 100% -20px -20px);
   }
   to {
-    opacity: 1;
     clip-path: inset(-20px -20px -20px -20px);
   }
 }
 .hero-ink {
-  animation: hero-ink 0.9s cubic-bezier(0.7, 0, 0.2, 1) var(--d, 0ms) both;
+  animation: hero-ink 0.65s cubic-bezier(0.7, 0, 0.2, 1) var(--d, 0ms) both;
 }
 
 @keyframes hero-stamp {
