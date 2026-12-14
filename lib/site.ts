@@ -1,4 +1,4 @@
-import { EMAIL, GITHUB, LINKEDIN } from "@/lib/content";
+import { EMAIL, GITHUB, LEETCODE, LINKEDIN, MEDIUM, TWITTER } from "@/lib/content";
 
 /**
  * Canonical site origin. Set NEXT_PUBLIC_SITE_URL in the hosting provider (e.g. https://yourdomain.com)
@@ -22,20 +22,25 @@ if (
 export const PERSON = {
   name: "Shubham Nanaware",
   alternateName: "Shubhamsrmn",
-  jobTitle: "Full-Stack, Frontend & Mobile Developer",
+  jobTitle: "Software Engineer — Full-Stack, Frontend & Mobile",
   city: "Pune",
   region: "Maharashtra",
   country: "IN",
 };
 
-export const SITE_TITLE = "Shubham Nanaware | Full-Stack, Frontend & Mobile Developer";
+export const SITE_TITLE = "Shubham Nanaware — Software Engineer | Full-Stack, Frontend & Mobile";
 
 export const SITE_DESCRIPTION =
-  "Portfolio of Shubham Nanaware, a Full-Stack & Frontend Developer in Pune, India. Nearly 4 years building React, Next.js, React Native, Node.js & AWS apps.";
+  "Shubham Nanaware — Software Engineer in Pune (~4 yrs). Building production web & mobile apps with React, Next.js, React Native, TypeScript, Node.js & AWS.";
 
 export const KEYWORDS = [
   "Shubham Nanaware",
+  "Shubham Nanaware software engineer",
+  "Shubham Nanaware developer",
+  "Shubham Nanaware Pune",
+  "Shubham Nanaware CentraLogic",
   "Shubhamsrmn",
+  "Software Engineer Pune",
   "front-end developer",
   "frontend developer",
   "frontend developer Pune",
@@ -45,6 +50,7 @@ export const KEYWORDS = [
   "React developer",
   "Next.js developer",
   "React Native developer",
+  "React Native Expo developer",
   "Expo developer",
   "Node.js developer",
   "TypeScript developer",
@@ -61,6 +67,7 @@ export const KEYWORDS = [
  * Evaluated at static build time so `dateModified` tracks the latest deployment.
  */
 export function buildJsonLd(lastModified = new Date().toISOString()) {
+  const rootUrl = `${SITE_URL}/`;
   const personId = `${SITE_URL}/#person`;
   const siteId = `${SITE_URL}/#website`;
   return {
@@ -75,7 +82,7 @@ export function buildJsonLd(lastModified = new Date().toISOString()) {
         familyName: "Nanaware",
         jobTitle: PERSON.jobTitle,
         description: SITE_DESCRIPTION,
-        url: SITE_URL,
+        url: rootUrl,
         mainEntityOfPage: `${SITE_URL}/#profile`,
         image: `${SITE_URL}/avatar.webp`,
         email: `mailto:${EMAIL}`,
@@ -84,6 +91,12 @@ export function buildJsonLd(lastModified = new Date().toISOString()) {
           addressLocality: PERSON.city,
           addressRegion: PERSON.region,
           addressCountry: PERSON.country,
+        },
+        hasOccupation: {
+          "@type": "Occupation",
+          name: "Full-Stack, Frontend & Mobile Software Engineer",
+          occupationLocation: { "@type": "City", name: PERSON.city },
+          skills: "React, Next.js, React Native, Expo, TypeScript, Node.js, PostgreSQL, DynamoDB, Redis, AWS, Docker, Jenkins",
         },
         worksFor: { "@type": "Organization", name: "CentraLogic" },
         alumniOf: {
@@ -117,13 +130,14 @@ export function buildJsonLd(lastModified = new Date().toISOString()) {
           "Web accessibility",
           "Internationalization",
         ],
-        sameAs: [LINKEDIN, GITHUB],
+        sameAs: [LINKEDIN, GITHUB, LEETCODE, MEDIUM, TWITTER],
       },
       {
         "@type": "WebSite",
         "@id": siteId,
-        url: SITE_URL,
+        url: rootUrl,
         name: `${PERSON.name} — Portfolio`,
+        alternateName: ["Shubhamsrmn", "shubhamsrmn.com"],
         description: SITE_DESCRIPTION,
         inLanguage: "en",
         publisher: { "@id": personId },
@@ -131,7 +145,7 @@ export function buildJsonLd(lastModified = new Date().toISOString()) {
       {
         "@type": "ProfilePage",
         "@id": `${SITE_URL}/#profile`,
-        url: SITE_URL,
+        url: rootUrl,
         name: SITE_TITLE,
         description: SITE_DESCRIPTION,
         dateCreated: "2026-11-09T00:00:00.000Z",

@@ -59,8 +59,8 @@ echo ">> 3/4 HTML, robots, sitemap, RSC payloads (edge-cached, browser-revalidat
 $SYNC --exclude "*" --include "*.html" --include "*.txt" --include "*.xml" \
       --exclude "_next/static/*" --cache-control "public,max-age=0,s-maxage=31536000,must-revalidate"
 
-echo ">> 4/4 Removing files left over from a previous deployment"
-aws s3 sync out "s3://$BUCKET" --region "$REGION" $DRY --delete --size-only
+echo ">> 4/4 Removing stale non-hashed files from a previous deployment (keeping immutable _next/static chunks)"
+aws s3 sync out "s3://$BUCKET" --region "$REGION" $DRY --exclude "_next/static/*" --delete --size-only
 
 if [ -n "$DRY" ]; then echo ">> Dry run finished."; exit 0; fi
 
