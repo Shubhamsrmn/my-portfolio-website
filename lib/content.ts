@@ -3,6 +3,9 @@
 export const EMAIL = "shubhamnanaware0294@gmail.com";
 export const GITHUB = "https://github.com/Shubhamsrmn";
 export const LINKEDIN = "https://www.linkedin.com/in/shubham-nanaware-4b0b23211";
+export const LEETCODE = "https://leetcode.com/u/shubhamsrmn";
+export const MEDIUM = "https://medium.com/@shubhamsrmn";
+export const TWITTER = "https://twitter.com/shubhamsrmn";
 export const RESUME = "/Shubham_Nanaware_Resume.pdf";
 
 export const NAV = [
@@ -22,17 +25,17 @@ export const NUMBERS = [
 
 export const WHAT_I_DO = [
   {
-    title: "Web apps",
+    title: "Frontend & Next.js",
     body: "Fast, search-friendly websites in React and Next.js. I moved a Django site to Next.js and made it 50% faster.",
     tags: "React · Next.js · TypeScript · Tailwind",
   },
   {
-    title: "Mobile apps",
+    title: "Mobile · React Native",
     body: "iOS and Android apps from one React Native (Expo) codebase, shipped to the App Store and Google Play.",
     tags: "React Native · Expo · Redux · React Query",
   },
   {
-    title: "Backend & cloud",
+    title: "Backend & AWS",
     body: "APIs, databases and caching that stay quick under load, running on AWS and released through automated pipelines.",
     tags: "Node.js · PostgreSQL · DynamoDB · Redis · AWS",
   },

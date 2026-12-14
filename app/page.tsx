@@ -17,7 +17,9 @@ import { nw } from "@/lib/typography";
 import {
   EMAIL,
   GITHUB,
+  LEETCODE,
   LINKEDIN,
+  MEDIUM,
   RESUME,
   NAV,
   NUMBERS,
@@ -32,7 +34,7 @@ import {
 } from "@/lib/content";
 
 const INTRO =
-  "Full-stack and frontend developer with nearly four years of experience shipping websites and mobile apps with React, Next.js, React Native and Node.js on AWS. At CentraLogic I helped build an app used by nearly 90,000 users around the world, and I use AI tools like Claude, Cursor and Codex every day to build faster.";
+  "Shubham Nanaware is a full-stack, frontend & mobile software engineer in Pune with nearly four years of experience shipping React, Next.js, React Native (Expo), TypeScript and Node.js apps on AWS. At CentraLogic I helped build an app for nearly 90,000 users worldwide, and I work daily with Claude, Cursor and Codex.";
 
 const CONTACT_COPY =
   "I\u2019m open to full-stack and mobile engineering roles. If you have a product that needs to be fast, reliable and used by many people, I\u2019d love to hear about it.";
@@ -91,10 +93,10 @@ export default function Home() {
             className="ink-press font-masthead font-black uppercase text-center text-masthead tracking-tight border-y-[3px] border-double border-ink-border py-3 md:py-4"
           >
             Shubham Nanaware
-            <span className="sr-only"> — Full-Stack, Frontend &amp; Mobile Developer in Pune, India</span>
+            <span className="sr-only"> — Software Engineer, Full-Stack, Frontend &amp; Mobile Developer in Pune, India</span>
           </h1>
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-1 py-2 font-mono text-label uppercase tracking-[0.08em] sm:tracking-wider border-b border-ink-border">
-            <span>Full-stack, frontend &amp; mobile developer</span>
+            <span>Software engineer · Full-stack, frontend &amp; mobile</span>
             <span className="hidden md:inline">React · Next.js · React Native · Node.js · AWS</span>
             <span>Nearly 4 years in production</span>
           </div>
@@ -137,8 +139,10 @@ export default function Home() {
                 </div>
                 <p className="mt-4 font-editorial text-body flex flex-wrap items-center gap-x-5 gap-y-0">
                   <span className="text-ink-muted italic">Find me on</span>
-                  <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className="link-sweep inline-flex items-center min-h-11 px-1 font-bold">LinkedIn<ArrowUpRight /></a>
-                  <a href={GITHUB} target="_blank" rel="noopener noreferrer" className="link-sweep inline-flex items-center min-h-11 px-1 font-bold">GitHub<ArrowUpRight /></a>
+                  <a href={LINKEDIN} target="_blank" rel="me noopener noreferrer" className="link-sweep inline-flex items-center min-h-11 px-1 font-bold">LinkedIn<ArrowUpRight /></a>
+                  <a href={GITHUB} target="_blank" rel="me noopener noreferrer" className="link-sweep inline-flex items-center min-h-11 px-1 font-bold">GitHub<ArrowUpRight /></a>
+                  <a href={LEETCODE} target="_blank" rel="me noopener noreferrer" className="link-sweep inline-flex items-center min-h-11 px-1 font-bold">LeetCode<ArrowUpRight /></a>
+                  <a href={MEDIUM} target="_blank" rel="me noopener noreferrer" className="link-sweep inline-flex items-center min-h-11 px-1 font-bold">Medium<ArrowUpRight /></a>
                   <a href={`mailto:${EMAIL}`} className="link-sweep inline-flex items-center min-h-11 px-1 font-bold">Email<ArrowUpRight /></a>
                 </p>
               </div>
